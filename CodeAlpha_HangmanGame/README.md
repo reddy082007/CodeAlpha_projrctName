@@ -1,4 +1,4 @@
-#CodeAlpha Hangman Game
+CodeAlpha Hangman Game
 About the Project
 Hangman is a simple word-guessing game developed using Python.
 The player tries to guess a hidden word by entering letters within a limited number of attempts.
